@@ -4,10 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hydro Performance Cleaning | Pressure Washing &amp; Soft Washing | Birmingham, AL</title>
-<meta name="description" content="Hydro Performance Cleaning: family owned, licensed and insured pressure washing and soft washing for homes and businesses around Birmingham, AL. House wash, roof wash, surface cleaning, gutters and windows. Call or text 205-728-9796.">
+<meta name="description" content="Hydro Performance Cleaning: family owned, licensed and insured pressure washing and soft washing for homes and businesses in Jefferson, Shelby, St. Clair, Blount and Walker counties, AL. House wash, roof wash, driveways, fences, gutters and windows. Call or text 205-728-9796.">
+<link rel="canonical" href="https://hydroperformancecleaning.com/">
 <meta property="og:title" content="Hydro Performance Cleaning">
 <meta property="og:description" content="Fast. Tough. Professional. Residential &amp; commercial pressure washing and soft washing. Call or text 205-728-9796.">
-<meta property="og:image" content="images/logo-full.jpg">
+<meta property="og:image" content="https://hydroperformancecleaning.com/images/logo-full.jpg">
+<meta property="og:url" content="https://hydroperformancecleaning.com/">
 <meta name="theme-color" content="#0e0d0d">
 <link rel="icon" href="images/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -31,7 +33,7 @@
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;padding:.95em 1.5em;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:1rem;font-family:inherit;transition:transform .15s,background .15s,box-shadow .15s}
   .btn:hover{transform:translateY(-2px)}
   .btn-blue{background:linear-gradient(180deg,var(--blue-l),var(--blue));color:#06121d;box-shadow:0 8px 24px rgba(47,143,216,.35)}
-  .btn-outline{border-color:rgba(239,231,218,.55);color:var(--cream)}
+  .btn-outline{border-color:rgba(239,231,218,.55);color:var(--cream);background:transparent}
   .btn-outline:hover{background:rgba(255,255,255,.06)}
   .btn-red{background:var(--red);color:#fff}
 
@@ -158,7 +160,54 @@
   .foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px}
   .foot img{width:120px}
   footer a{color:var(--cream);text-decoration:none}
+  @media (max-width:700px){.foot>div{text-align:left!important}}
   .tag{font-family:Saira,sans-serif;font-style:italic;font-weight:800;text-transform:uppercase;letter-spacing:.2em;color:var(--blue-l);font-size:.85rem}
+
+
+  /* gallery filters */
+  .filters{display:flex;flex-wrap:wrap;gap:8px;margin:-18px 0 28px}
+  .filters button{font:inherit;font-weight:700;font-size:.9rem;padding:.55em 1.05em;border-radius:999px;border:1px solid #393c43;background:transparent;color:var(--muted);cursor:pointer}
+  .filters button:hover{color:var(--cream);border-color:var(--blue-l)}
+  .filters button.on{background:var(--blue);border-color:var(--blue);color:#06121d}
+  .shot.hide{display:none}
+  @media (max-width:600px){.gallery{columns:2;column-gap:10px}.shot{margin-bottom:10px;border-radius:10px}.shot figcaption{left:6px;bottom:6px;font-size:.62rem;padding:.3em .55em}.filters{margin-top:-24px}}
+  .more-row{text-align:center;margin-top:12px}
+  .lb .nav-b{position:absolute;top:50%;transform:translateY(-50%);right:auto;font-size:3rem;padding:10px 16px;opacity:.85}
+  .lb .prev{left:8px}.lb .next{right:8px;left:auto}
+  .lb .cap{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:var(--cream);font-family:Saira,sans-serif;font-style:italic;font-weight:800;text-transform:uppercase;letter-spacing:.06em}
+
+  /* reviews */
+  .reviews{background:var(--bg-2)}
+  .rv-grid{columns:3 320px;column-gap:20px}
+  .review{break-inside:avoid;margin:0 0 20px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+  .review p{margin:.7em 0 1.1em;color:#d6d8db;font-size:1.02rem}
+  .rv-tag{display:inline-flex;align-items:center;gap:.45em;font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--blue-l)}
+  .review footer{display:flex;align-items:center;gap:.7rem;background:none;border:0;padding:0;font-size:.95rem;color:var(--cream)}
+  .review footer small{display:block;color:var(--muted);font-weight:500}
+  .rv-av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-family:Saira,sans-serif;font-weight:800;font-style:italic;background:linear-gradient(160deg,var(--blue),var(--red));color:#fff}
+  .rv-cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:16px}
+
+  /* about */
+  .about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;align-items:center}
+  @media (max-width:880px){.about-grid{grid-template-columns:1fr}}
+  .about-photo{position:relative;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 70px rgba(0,0,0,.5);max-width:460px}
+  .about-photo img{width:100%}
+  .about-photo .badge{position:absolute;left:14px;bottom:14px;width:88px;height:88px;border-radius:50%;border:3px solid var(--bg)}
+  .about p{color:#cfd2d6;font-size:1.06rem}
+  .sig{font-family:Saira,sans-serif;font-style:italic;font-weight:800;text-transform:uppercase;color:var(--blue-l);letter-spacing:.06em}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:26px 0}
+  .stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;text-align:center}
+  .stat b{display:block;font-family:Saira,sans-serif;font-style:italic;font-weight:900;font-size:2rem;color:var(--cream);line-height:1}
+  .stat span{color:var(--muted);font-size:.85rem}
+  .area h3{font-family:Saira,sans-serif;font-style:italic;font-weight:800;text-transform:uppercase;color:var(--cream);margin:0 0 10px;font-size:1.1rem;letter-spacing:.04em}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{padding:.45em .9em;border-radius:999px;background:rgba(47,143,216,.12);border:1px solid rgba(108,196,243,.35);color:var(--cream);font-weight:600;font-size:.9rem}
+  .chip.dim{background:none;color:var(--muted)}
+  .fb-link{display:inline-flex;align-items:center;gap:.5em}
+  .hero-proof{display:inline-flex;align-items:center;gap:.5em;margin-top:22px;color:var(--muted);font-weight:600;text-decoration:none;font-size:.95rem}
+  .hero-proof:hover{color:var(--cream)}
+  .svc-minis{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  @media (max-width:600px){.svc-minis{grid-template-columns:1fr}}
 
   .mobile-bar{display:none}
   @media (max-width:700px){
@@ -169,6 +218,9 @@
     body{padding-bottom:54px}
   }
 </style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Hydro Performance Cleaning, LLC","url":"https://hydroperformancecleaning.com/","image":"https://hydroperformancecleaning.com/images/logo-full.jpg","logo":"https://hydroperformancecleaning.com/images/logo-mark.jpg","telephone":"+1-205-728-9796","email":"hpcleans@outlook.com","description":"Family owned, licensed and insured residential and commercial pressure washing and soft washing.","areaServed":["Jefferson County, AL","Shelby County, AL","St. Clair County, AL","Blount County, AL","Walker County, AL"],"sameAs":["https://www.facebook.com/share/1DcQUtAquC/"],"slogan":"Fast. Tough. Professional."}
+</script>
 </head>
 <body>
 
@@ -181,7 +233,8 @@
     <nav class="nav-links">
       <a href="#services">Services</a>
       <a href="#work">Our Work</a>
-      <a href="#how">How It Works</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#about">About</a>
       <a href="#quote">Free Quote</a>
       <a class="btn btn-blue" href="tel:+12057289796">Call 205-728-9796</a>
     </nav>
@@ -197,11 +250,12 @@
           <span class="pill red">Family Owned &amp; Operated</span>
         </div>
         <h1 class="display">Fast. <span class="blue">Tough.</span><br><span class="red">Pro</span>fessional.</h1>
-        <p class="lead">Residential and commercial pressure washing and soft washing around Birmingham, AL. House washes, roofs, driveways, gutters and windows, done right the first time.</p>
+        <p class="lead">Residential and commercial pressure washing and soft washing across Jefferson, Shelby, St. Clair, Blount and Walker counties. House washes, roofs, driveways, fences, gutters and windows, done right the first time.</p>
         <div class="hero-ctas">
           <a class="btn btn-blue" href="#quote">Get a Free Quote</a>
           <a class="btn btn-outline" href="sms:+12057289796">Text Us Photos</a>
         </div>
+        <a class="hero-proof" href="#reviews"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2 21h4V9H2zm20-11a2 2 0 00-2-2h-6.3l1-4.6v-.3a1.5 1.5 0 00-.4-1L13.2 1 6.6 7.6A2 2 0 006 9v10a2 2 0 002 2h9a2 2 0 001.8-1.2l3-7.1A2 2 0 0022 12z"/></svg> Recommended by customers on Facebook →</a>
       </div>
       <div class="hero-logo">
         <img src="images/logo-full.jpg" alt="Hydro Performance Cleaning: pressure washer and gauge logo">
@@ -214,7 +268,7 @@
       <div class="trust-item"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>Licensed &amp; Insured</div>
       <div class="trust-item"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg>Family Owned</div>
       <div class="trust-item"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V4h8v3"/></svg>Residential &amp; Commercial</div>
-      <div class="trust-item"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2"><path d="M4 4h16v12H8l-4 4z"/></svg>Free Quotes</div>
+      <div class="trust-item"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>6+ Years Experience</div>
     </div>
   </div>
 
@@ -227,26 +281,30 @@
       </div>
       <div class="svc-grid">
         <article class="svc">
-          <img src="images/storefront.jpg" alt="Commercial storefront before and after power washing" loading="lazy">
-          <div class="svc-body"><h3>Residential &amp; Commercial Power Washing</h3><p>Storefronts, sidewalks, parking areas, buildings and homes. One-time cleanings or recurring service.</p></div>
+          <img src="images/work/storefront-sidewalk-sm.jpg" alt="Commercial storefront sidewalk before and after power washing" loading="lazy">
+          <div class="svc-body"><h3>Residential &amp; Commercial Power Washing</h3><p>Storefronts, sidewalks, buildings, churches and homes. Fully licensed and insured for commercial work.</p></div>
         </article>
         <article class="svc">
-          <img src="images/house-wash.jpg" alt="House siding before and after house wash" loading="lazy">
+          <img src="images/work/house-wash-siding-brick-sm.jpg" alt="House siding before and after house wash" loading="lazy">
           <div class="svc-body"><h3>House Wash</h3><p>Green mildew, algae and grime lifted off vinyl, brick and painted siding without damaging it.</p></div>
         </article>
         <article class="svc">
-          <img src="images/roof-moss.jpg" alt="Moss-covered roof before and after roof wash" loading="lazy">
-          <div class="svc-body"><h3>Roof Wash</h3><p>Moss, lichen and black streaks treated gently on shingle and metal roofs. No high pressure on your roof.</p></div>
+          <img src="images/work/carport-roof-moss-sm.jpg" alt="Moss-covered roof before and after roof wash" loading="lazy">
+          <div class="svc-body"><h3>Roof Wash</h3><p>Moss, lichen and black streaks treated on shingle and metal roofs, from homes to church buildings.</p></div>
         </article>
         <article class="svc">
-          <img src="images/driveway.jpg" alt="Driveway before and after surface cleaning" loading="lazy">
+          <img src="images/work/driveway-garage-sm.jpg" alt="Driveway before and after surface cleaning" loading="lazy">
           <div class="svc-body"><h3>Surface Cleaning</h3><p>Driveways, patios, pool decks and walkways. Concrete, flagstone and brick brought back to their true color.</p></div>
         </article>
         <article class="svc">
-          <img src="images/neighborhood-entrance.jpg" alt="Stone neighborhood entrance before and after soft wash" loading="lazy">
+          <img src="images/work/archers-brook-sign-sm.jpg" alt="Stone neighborhood entrance before and after soft wash" loading="lazy">
           <div class="svc-body"><h3>Soft Wash</h3><p>Low-pressure cleaning for stone, stucco, signs and delicate surfaces. Safe on anything that can't take a blast.</p></div>
         </article>
-        <div class="svc-pair">
+        <article class="svc">
+          <img src="images/work/wood-fence-2-sm.jpg" alt="Wood fence before and after cleaning" loading="lazy">
+          <div class="svc-body"><h3>Fence &amp; Deck Cleaning</h3><p>Wood and vinyl fences, decks and outbuildings brightened back up and ready for summer.</p></div>
+        </article>
+        <div class="svc-minis">
           <article class="svc mini">
             <span class="svc-ic"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M3 6h18l-2 5H5z"/><path d="M7 11v4M12 11v6M17 11v4"/></svg></span>
             <div class="svc-body"><h3>Gutter Cleaning</h3><p>Gutters cleared and flushed so water drains the way it should.</p></div>
@@ -265,28 +323,143 @@
       <div class="head">
         <span class="kicker">Before &amp; After</span>
         <h2 class="display">See the difference</h2>
-        <p>Real jobs, real photos. Tap any photo to see it full size.</p>
+        <p>Real jobs from around central Alabama. Tap any photo to see it full size.</p>
       </div>
-      <div class="gallery">
-        <figure class="shot"><img src="images/house-wash.jpg" alt="House wash before and after" loading="lazy"><figcaption>House Wash</figcaption></figure>
-        <figure class="shot"><img src="images/neighborhood-entrance.jpg" alt="Neighborhood entrance before and after" loading="lazy"><figcaption>Neighborhood Entrance</figcaption></figure>
-        <figure class="shot"><img src="images/driveway.jpg" alt="Driveway before and after" loading="lazy"><figcaption>Driveway</figcaption></figure>
-        <figure class="shot"><img src="images/metal-roof.jpg" alt="Metal roof before and after" loading="lazy"><figcaption>Metal Roof</figcaption></figure>
-        <figure class="shot"><img src="images/brick-steps.jpg" alt="Brick steps before and after" loading="lazy"><figcaption>Brick Steps</figcaption></figure>
-        <figure class="shot"><img src="images/roof-moss.jpg" alt="Shingle roof moss removal before and after" loading="lazy"><figcaption>Roof Moss Removal</figcaption></figure>
-        <figure class="shot"><img src="images/flagstone-patio.jpg" alt="Flagstone patio before and after" loading="lazy"><figcaption>Flagstone Patio</figcaption></figure>
-        <figure class="shot"><img src="images/storefront.jpg" alt="Storefront before and after" loading="lazy"><figcaption>Storefront</figcaption></figure>
-        <figure class="shot"><img src="images/pool-deck.jpg" alt="Pool deck before and after" loading="lazy"><figcaption>Pool Deck</figcaption></figure>
+      <div class="filters" role="group" aria-label="Filter photos">
+        <button type="button" class="on" data-f="all">All</button>
+        <button type="button" data-f="house">House Washing</button>
+        <button type="button" data-f="roof">Roofs</button>
+        <button type="button" data-f="concrete">Driveways &amp; Concrete</button>
+        <button type="button" data-f="fence">Fences &amp; Decks</button>
+        <button type="button" data-f="commercial">Commercial</button>
+      </div>
+      <div class="gallery" id="gallery">
+        <figure class="shot" data-cat="house"><img src="images/work/house-wash-siding-brick-sm.jpg" data-full="images/work/house-wash-siding-brick.jpg" alt="House Wash: before and after" loading="lazy"><figcaption>House Wash</figcaption></figure>
+        <figure class="shot" data-cat="roof"><img src="images/work/carport-roof-moss-sm.jpg" data-full="images/work/carport-roof-moss.jpg" alt="Roof Moss Removal: before and after" loading="lazy"><figcaption>Roof Moss Removal</figcaption></figure>
+        <figure class="shot" data-cat="concrete"><img src="images/work/flagstone-firepit-sm.jpg" data-full="images/work/flagstone-firepit.jpg" alt="Flagstone Patio: before and after" loading="lazy"><figcaption>Flagstone Patio</figcaption></figure>
+        <figure class="shot" data-cat="commercial concrete"><img src="images/work/storefront-sidewalk-sm.jpg" data-full="images/work/storefront-sidewalk.jpg" alt="Storefront & Sidewalk: before and after" loading="lazy"><figcaption>Storefront &amp; Sidewalk</figcaption></figure>
+        <figure class="shot" data-cat="concrete"><img src="images/work/pool-deck-concrete-sm.jpg" data-full="images/work/pool-deck-concrete.jpg" alt="Pool Deck: before and after" loading="lazy"><figcaption>Pool Deck</figcaption></figure>
+        <figure class="shot" data-cat="roof commercial"><img src="images/work/church-metal-roof-sm.jpg" data-full="images/work/church-metal-roof.jpg" alt="Church Metal Roof: before and after" loading="lazy"><figcaption>Church Metal Roof</figcaption></figure>
+        <figure class="shot" data-cat="house"><img src="images/work/house-wash-yellow-sm.jpg" data-full="images/work/house-wash-yellow.jpg" alt="House Wash: before and after" loading="lazy"><figcaption>House Wash</figcaption></figure>
+        <figure class="shot" data-cat="fence"><img src="images/work/wood-fence-2-sm.jpg" data-full="images/work/wood-fence-2.jpg" alt="Wood Fence: before and after" loading="lazy"><figcaption>Wood Fence</figcaption></figure>
+        <figure class="shot" data-cat="concrete"><img src="images/work/driveway-garage-sm.jpg" data-full="images/work/driveway-garage.jpg" alt="Driveway: before and after" loading="lazy"><figcaption>Driveway</figcaption></figure>
+        <figure class="shot" data-cat="roof"><img src="images/work/lake-pavilion-roof-sm.jpg" data-full="images/work/lake-pavilion-roof.jpg" alt="Pavilion Metal Roof: before and after" loading="lazy"><figcaption>Pavilion Metal Roof</figcaption></figure>
+        <figure class="shot" data-cat="commercial"><img src="images/work/metal-building-sm.jpg" data-full="images/work/metal-building.jpg" alt="Metal Building: before and after" loading="lazy"><figcaption>Metal Building</figcaption></figure>
+        <figure class="shot" data-cat="fence house"><img src="images/work/deck-and-house-sm.jpg" data-full="images/work/deck-and-house.jpg" alt="Deck & House Wash: before and after" loading="lazy"><figcaption>Deck &amp; House Wash</figcaption></figure>
+        <figure class="shot" data-cat="commercial"><img src="images/work/archers-brook-sign-sm.jpg" data-full="images/work/archers-brook-sign.jpg" alt="Neighborhood Entrance: before and after" loading="lazy"><figcaption>Neighborhood Entrance</figcaption></figure>
+        <figure class="shot" data-cat="house"><img src="images/work/chimney-siding-sm.jpg" data-full="images/work/chimney-siding.jpg" alt="Siding & Chimney: before and after" loading="lazy"><figcaption>Siding &amp; Chimney</figcaption></figure>
+        <figure class="shot" data-cat="concrete"><img src="images/work/driveway-curve-sm.jpg" data-full="images/work/driveway-curve.jpg" alt="Driveway: before and after" loading="lazy"><figcaption>Driveway</figcaption></figure>
+        <figure class="shot" data-cat="fence"><img src="images/work/vinyl-fence-sm.jpg" data-full="images/work/vinyl-fence.jpg" alt="Vinyl Fence: before and after" loading="lazy"><figcaption>Vinyl Fence</figcaption></figure>
+        <figure class="shot" data-cat="roof"><img src="images/work/metal-roof-home-sm.jpg" data-full="images/work/metal-roof-home.jpg" alt="Metal Roof: before and after" loading="lazy"><figcaption>Metal Roof</figcaption></figure>
+        <figure class="shot" data-cat="commercial"><img src="images/work/stone-column-commercial-sm.jpg" data-full="images/work/stone-column-commercial.jpg" alt="Stone Columns: before and after" loading="lazy"><figcaption>Stone Columns</figcaption></figure>
+        <figure class="shot" data-cat="house"><img src="images/work/house-wash-3-sm.jpg" data-full="images/work/house-wash-3.jpg" alt="House Wash: before and after" loading="lazy"><figcaption>House Wash</figcaption></figure>
+        <figure class="shot" data-cat="concrete"><img src="images/work/pool-deck-2-sm.jpg" data-full="images/work/pool-deck-2.jpg" alt="Pool Deck: before and after" loading="lazy"><figcaption>Pool Deck</figcaption></figure>
+        <figure class="shot" data-cat="commercial concrete"><img src="images/work/ballpark-walkway-sm.jpg" data-full="images/work/ballpark-walkway.jpg" alt="Ballpark Walkway: before and after" loading="lazy"><figcaption>Ballpark Walkway</figcaption></figure>
+        <figure class="shot" data-cat="fence"><img src="images/work/wood-fence-1-sm.jpg" data-full="images/work/wood-fence-1.jpg" alt="Wood Fence: before and after" loading="lazy"><figcaption>Wood Fence</figcaption></figure>
+        <figure class="shot" data-cat="house"><img src="images/work/brick-gable-sm.jpg" data-full="images/work/brick-gable.jpg" alt="Brick & Siding: before and after" loading="lazy"><figcaption>Brick &amp; Siding</figcaption></figure>
+        <figure class="shot" data-cat="concrete"><img src="images/work/long-driveway-sm.jpg" data-full="images/work/long-driveway.jpg" alt="Long Driveway: before and after" loading="lazy"><figcaption>Long Driveway</figcaption></figure>
+        <figure class="shot" data-cat="fence house"><img src="images/work/deck-and-siding-sm.jpg" data-full="images/work/deck-and-siding.jpg" alt="Deck & Siding: before and after" loading="lazy"><figcaption>Deck &amp; Siding</figcaption></figure>
+        <figure class="shot" data-cat="concrete"><img src="images/work/white-brick-home-sm.jpg" data-full="images/work/white-brick-home.jpg" alt="Walkway & Driveway: before and after" loading="lazy"><figcaption>Walkway &amp; Driveway</figcaption></figure>
+        <figure class="shot" data-cat="house"><img src="images/work/house-wash-2-sm.jpg" data-full="images/work/house-wash-2.jpg" alt="House Wash: before and after" loading="lazy"><figcaption>House Wash</figcaption></figure>
+        <figure class="shot" data-cat="concrete"><img src="images/work/basketball-court-sm.jpg" data-full="images/work/basketball-court.jpg" alt="Basketball Court: before and after" loading="lazy"><figcaption>Basketball Court</figcaption></figure>
+        <figure class="shot" data-cat="fence"><img src="images/work/metal-shed-sm.jpg" data-full="images/work/metal-shed.jpg" alt="Metal Shed: before and after" loading="lazy"><figcaption>Metal Shed</figcaption></figure>
+        <figure class="shot" data-cat="house"><img src="images/work/vinyl-siding-sm.jpg" data-full="images/work/vinyl-siding.jpg" alt="Vinyl Siding: before and after" loading="lazy"><figcaption>Vinyl Siding</figcaption></figure>
+        <figure class="shot" data-cat="concrete"><img src="images/work/driveway-hill-sm.jpg" data-full="images/work/driveway-hill.jpg" alt="Driveway: before and after" loading="lazy"><figcaption>Driveway</figcaption></figure>
+        <figure class="shot" data-cat="concrete"><img src="images/work/driveway-1-sm.jpg" data-full="images/work/driveway-1.jpg" alt="Driveway: before and after" loading="lazy"><figcaption>Driveway</figcaption></figure>
+        <figure class="shot" data-cat="concrete"><img src="images/work/brick-steps-sm.jpg" data-full="images/work/brick-steps.jpg" alt="Brick Steps: before and after" loading="lazy"><figcaption>Brick Steps</figcaption></figure>
+      </div>
+      <div class="more-row"><button type="button" class="btn btn-outline" id="moreBtn">Show all 33 jobs</button></div>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews">
+    <div class="wrap">
+      <div class="head">
+        <span class="kicker">Customer Reviews</span>
+        <h2 class="display">Neighbors call us back</h2>
+        <p>Straight from our Facebook recommendations.</p>
+      </div>
+      <div class="rv-grid">
+        <blockquote class="review">
+          <div class="rv-tag"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2 21h4V9H2zm20-11a2 2 0 00-2-2h-6.3l1-4.6v-.3a1.5 1.5 0 00-.4-1L13.2 1 6.6 7.6A2 2 0 006 9v10a2 2 0 002 2h9a2 2 0 001.8-1.2l3-7.1A2 2 0 0022 12z"/></svg> Recommends · House Wash</div>
+          <p>“Wonderful experience and communication from Hunter &amp; Ashley! When my husband saw it, he said it looks like everything is new and glowing! Everything looked so clean afterward! Highly recommend!”</p>
+          <footer><span class="rv-av">E</span><span><b>Emily B.</b><small>Apr 2026 · Facebook</small></span></footer>
+        </blockquote>
+        <blockquote class="review">
+          <div class="rv-tag"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2 21h4V9H2zm20-11a2 2 0 00-2-2h-6.3l1-4.6v-.3a1.5 1.5 0 00-.4-1L13.2 1 6.6 7.6A2 2 0 006 9v10a2 2 0 002 2h9a2 2 0 001.8-1.2l3-7.1A2 2 0 0022 12z"/></svg> Recommends · House &amp; Metal Roof</div>
+          <p>“Hunter was on time, professional, and did an outstanding job pressure washing our entire house, including our very steep galvanized metal roof. It looks brand new. He worked quickly, paid close attention to detail, and I couldn’t be happier. I would highly recommend him.”</p>
+          <footer><span class="rv-av">C</span><span><b>Connie F.</b><small>Jan 2026 · Facebook</small></span></footer>
+        </blockquote>
+        <blockquote class="review">
+          <div class="rv-tag"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2 21h4V9H2zm20-11a2 2 0 00-2-2h-6.3l1-4.6v-.3a1.5 1.5 0 00-.4-1L13.2 1 6.6 7.6A2 2 0 006 9v10a2 2 0 002 2h9a2 2 0 001.8-1.2l3-7.1A2 2 0 0022 12z"/></svg> Recommends · House &amp; Carport</div>
+          <p>“Hunter and Ashley are a joy to work with. Ashley was quick to respond and provide an estimate for my exterior house and carport cleaning. Hunter arrived on time and was very professional and considerate with our property. I highly recommend Hydro Performance Cleaning, LLC for all of your exterior cleaning needs.”</p>
+          <footer><span class="rv-av">R</span><span><b>Robin A.</b><small>Oct 2025 · Facebook</small></span></footer>
+        </blockquote>
+        <blockquote class="review">
+          <div class="rv-tag"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2 21h4V9H2zm20-11a2 2 0 00-2-2h-6.3l1-4.6v-.3a1.5 1.5 0 00-.4-1L13.2 1 6.6 7.6A2 2 0 006 9v10a2 2 0 002 2h9a2 2 0 001.8-1.2l3-7.1A2 2 0 0022 12z"/></svg> Recommends · Metal Roof, Brick &amp; Decks</div>
+          <p>“Our business with Hunter has been nothing but professional. His rates are very competitive. He washed our metal roof, brick siding and the decks and did an outstanding job. We look forward to using his cleaning services in the future.”</p>
+          <footer><span class="rv-av">J</span><span><b>John V.</b><small>Sep 2025 · Facebook</small></span></footer>
+        </blockquote>
+        <blockquote class="review">
+          <div class="rv-tag"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2 21h4V9H2zm20-11a2 2 0 00-2-2h-6.3l1-4.6v-.3a1.5 1.5 0 00-.4-1L13.2 1 6.6 7.6A2 2 0 006 9v10a2 2 0 002 2h9a2 2 0 001.8-1.2l3-7.1A2 2 0 0022 12z"/></svg> Recommends · House, Pool Deck &amp; Driveway</div>
+          <p>“Hydro Performance Cleaning practically did our entire property: soft house wash, pool deck, retaining wall and driveway. They did an exceptional job. Will use again, and highly recommend.”</p>
+          <footer><span class="rv-av">K</span><span><b>Kelli S.</b><small>Jun 2025 · Facebook</small></span></footer>
+        </blockquote>
+        <blockquote class="review">
+          <div class="rv-tag"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2 21h4V9H2zm20-11a2 2 0 00-2-2h-6.3l1-4.6v-.3a1.5 1.5 0 00-.4-1L13.2 1 6.6 7.6A2 2 0 006 9v10a2 2 0 002 2h9a2 2 0 001.8-1.2l3-7.1A2 2 0 0022 12z"/></svg> Recommends · House Wash · Smith Lake</div>
+          <p>“I had a great experience with Hydro Performance Cleaning. Hunter was so personable and he took every precaution to protect our home when washing. We live on Smith Lake and we never know if vendors will show up. Hunter communicated perfectly and showed up at the time he promised. He did an amazing job. We will be a repeat customer!”</p>
+          <footer><span class="rv-av">T</span><span><b>Tammy J.</b><small>May 2025 · Facebook</small></span></footer>
+        </blockquote>
+        <blockquote class="review">
+          <div class="rv-tag"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2 21h4V9H2zm20-11a2 2 0 00-2-2h-6.3l1-4.6v-.3a1.5 1.5 0 00-.4-1L13.2 1 6.6 7.6A2 2 0 006 9v10a2 2 0 002 2h9a2 2 0 001.8-1.2l3-7.1A2 2 0 0022 12z"/></svg> Recommends · Church Roof</div>
+          <p>“They had a pretty tough job ahead of them cleaning our church roof. They worked diligently making sure that it was right and it turned out great. They gave us a price and did exactly what they said they would do. Highly recommend.”</p>
+          <footer><span class="rv-av">B</span><span><b>Brad W.</b><small>Apr 2025 · Facebook</small></span></footer>
+        </blockquote>
+        <blockquote class="review">
+          <div class="rv-tag"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2 21h4V9H2zm20-11a2 2 0 00-2-2h-6.3l1-4.6v-.3a1.5 1.5 0 00-.4-1L13.2 1 6.6 7.6A2 2 0 006 9v10a2 2 0 002 2h9a2 2 0 001.8-1.2l3-7.1A2 2 0 0022 12z"/></svg> Recommends · Pool Deck</div>
+          <p>“Hunter was friendly and quick to get us on his schedule. He was very knowledgeable about cleaning paver decking and addressed any questions we had ahead of time. He cleaned our pool decking so well it looks brand new. If you are looking for a person or company that goes above and beyond, Hunter is who you should contact.”</p>
+          <footer><span class="rv-av">L</span><span><b>Laura W.</b><small>Feb 2025 · Facebook</small></span></footer>
+        </blockquote>
+      </div>
+      <div class="rv-cta">
+        <a class="btn btn-blue fb-link" href="https://www.facebook.com/share/1DcQUtAquC/" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8V6c0-.9.6-1 1-1h2V1h-3c-3.3 0-4 2.4-4 4v3H7v4h3v11h4V12h3l.5-4z"/></svg>See us on Facebook</a>
       </div>
     </div>
   </section>
 
-  <section class="motto">
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <div class="about-photo">
+        <img src="images/hunter-at-work.jpg" alt="Hunter cleaning a driveway with a surface cleaner" loading="lazy">
+        <img class="badge" src="images/logo-mark.jpg" alt="">
+      </div>
+      <div>
+        <span class="kicker">About Us</span>
+        <h2 class="display" style="font-size:clamp(2rem,4.4vw,3.1rem);margin:.25em 0 .4em;color:var(--cream)">Meet Hunter &amp; Ashley</h2>
+        <p>For over six years, we’ve provided a wide variety of exterior cleaning, including both pressure and soft washing, for homes and businesses across the Birmingham area. Our work is hands-on, from hauling hoses and setting up equipment to tackling years of buildup on driveways, siding and roofs. Every property is different, so we take the time to choose the right cleaning method, protect the surrounding landscaping, and check the details before we pack up.</p>
+        <p>I’m proud of the work it took to build this business and the trust we’ve earned from customers who call us back year after year. Seeing the difference after a long day of work is still one of the best parts of what we do.</p>
+        <div class="sig">Hunter Phelps, Owner</div>
+        <div class="stats">
+          <div class="stat"><b>6+</b><span>Years in business</span></div>
+          <div class="stat"><b>5</b><span>Counties served</span></div>
+          <div class="stat"><b>100%</b><span>Licensed &amp; insured</span></div>
+        </div>
+        <div class="area">
+          <h3>Where we work</h3>
+          <div class="chips">
+            <span class="chip">Jefferson County</span><span class="chip">Shelby County</span><span class="chip">St. Clair County</span><span class="chip">Blount County</span><span class="chip">Walker County</span><span class="chip dim">+ surrounding areas</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="motto" style="background:var(--bg)">
     <div class="wrap">
       <div class="display">Fast <i>•</i> <span>Tough</span> <i>•</i> Professional</div>
       <div class="why-grid">
         <div class="why"><h3>Family Owned &amp; Operated</h3><p>A local small business. You deal with the owner from the first text to the final rinse.</p></div>
-        <div class="why"><h3>Licensed &amp; Insured</h3><p>Your home and property are protected on every job.</p></div>
+        <div class="why"><h3>Licensed &amp; Insured</h3><p>100% licensed and insured, for residential and commercial work. Your property is protected on every job.</p></div>
         <div class="why"><h3>Right Method, Every Surface</h3><p>Soft wash for siding and roofs, pressure for concrete and stone. Nothing gets blasted that shouldn't.</p></div>
       </div>
     </div>
@@ -321,7 +494,8 @@
         <ul class="contact">
           <li><a href="tel:+12057289796"><span class="c-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M5 3h4l2 5-3 2a12 12 0 006 6l2-3 5 2v4a2 2 0 01-2 2A17 17 0 013 5a2 2 0 012-2"/></svg></span><span>205-728-9796<small>Call us</small></span></a></li>
           <li><a href="sms:+12057289796"><span class="c-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M4 4h16v12H8l-4 4z"/></svg></span><span>Text photos for a quote<small>Usually the fastest way to a price</small></span></a></li>
-          <li><a href="mailto:ashley.hpcleans@gmail.com"><span class="c-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span>ashley.hpcleans@gmail.com<small>Email us</small></span></a></li>
+          <li><a href="mailto:hpcleans@outlook.com"><span class="c-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span>hpcleans@outlook.com<small>Email us</small></span></a></li>
+          <li><a href="https://www.facebook.com/share/1DcQUtAquC/" target="_blank" rel="noopener"><span class="c-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff"><path d="M14 8V6c0-.9.6-1 1-1h2V1h-3c-3.3 0-4 2.4-4 4v3H7v4h3v11h4V12h3l.5-4z"/></svg></span><span>Facebook<small>Message us or see recent jobs</small></span></a></li>
         </ul>
       </div>
 
@@ -340,6 +514,7 @@
             <label><input type="checkbox" name="svc" value="Soft wash"> Soft Wash</label>
             <label><input type="checkbox" name="svc" value="Gutter cleaning"> Gutters</label>
             <label><input type="checkbox" name="svc" value="Window cleaning"> Windows</label>
+            <label><input type="checkbox" name="svc" value="Fence / deck"> Fence / Deck</label>
             <label><input type="checkbox" name="svc" value="Commercial"> Commercial</label>
           </div>
         </div>
@@ -360,11 +535,13 @@
     <img src="images/logo-full.jpg" alt="Hydro Performance Cleaning">
     <div>
       <div class="tag">Fast • Tough • Professional</div>
-      <div style="margin-top:6px">Family owned &amp; operated · Licensed &amp; insured · Birmingham, AL</div>
+      <div style="margin-top:6px">Family owned &amp; operated · Licensed &amp; insured</div>
+      <div>Serving Jefferson, Shelby, St. Clair, Blount &amp; Walker counties, AL</div>
     </div>
     <div style="text-align:right">
       <a href="tel:+12057289796">205-728-9796</a><br>
-      <a href="mailto:ashley.hpcleans@gmail.com">ashley.hpcleans@gmail.com</a><br>
+      <a href="mailto:hpcleans@outlook.com">hpcleans@outlook.com</a><br>
+      <a href="https://www.facebook.com/share/1DcQUtAquC/" target="_blank" rel="noopener">Facebook</a><br>
       © <span id="yr"></span> Hydro Performance Cleaning
     </div>
   </div>
@@ -377,19 +554,58 @@
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
   <button type="button" aria-label="Close" id="lbClose">×</button>
+  <button type="button" class="nav-b prev" aria-label="Previous photo" id="lbPrev">‹</button>
   <img id="lbImg" alt="">
+  <button type="button" class="nav-b next" aria-label="Next photo" id="lbNext">›</button>
+  <div class="cap" id="lbCap"></div>
 </div>
 
 <script>
   document.getElementById('yr').textContent = new Date().getFullYear();
 
-  const lb = document.getElementById('lb'), lbImg = document.getElementById('lbImg');
-  document.querySelectorAll('.shot img').forEach(img => img.addEventListener('click', () => {
-    lbImg.src = img.src; lbImg.alt = img.alt; lb.classList.add('open');
+  // gallery: filters + show more
+  const shots = [...document.querySelectorAll('.shot')], moreBtn = document.getElementById('moreBtn');
+  let filter = 'all', expanded = false;
+  function applyFilter(){
+    let n = 0;
+    shots.forEach(s => {
+      const match = filter === 'all' || s.dataset.cat.split(' ').includes(filter);
+      const show = match && (filter !== 'all' || expanded || n < 12);
+      if (match) n++;
+      s.classList.toggle('hide', !show);
+    });
+    moreBtn.parentElement.style.display = (filter === 'all' && !expanded) ? '' : 'none';
+  }
+  document.querySelectorAll('.filters button').forEach(b => b.addEventListener('click', () => {
+    document.querySelectorAll('.filters button').forEach(x => x.classList.toggle('on', x === b));
+    filter = b.dataset.f; applyFilter();
   }));
+  moreBtn.addEventListener('click', () => { expanded = true; applyFilter(); });
+  applyFilter();
+
+  // lightbox
+  const lb = document.getElementById('lb'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
+  let cur = -1;
+  const visible = () => shots.filter(s => !s.classList.contains('hide'));
+  function show(i){
+    const v = visible(); if (!v.length) return;
+    cur = (i + v.length) % v.length;
+    const img = v[cur].querySelector('img');
+    lbImg.src = img.dataset.full || img.src; lbImg.alt = img.alt;
+    lbCap.textContent = v[cur].querySelector('figcaption').textContent;
+    lb.classList.add('open');
+  }
+  shots.forEach(s => s.addEventListener('click', () => show(visible().indexOf(s))));
   const close = () => lb.classList.remove('open');
-  lb.addEventListener('click', e => { if (e.target !== lbImg) close(); });
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+  document.getElementById('lbPrev').addEventListener('click', e => { e.stopPropagation(); show(cur - 1); });
+  document.getElementById('lbNext').addEventListener('click', e => { e.stopPropagation(); show(cur + 1); });
+  lb.addEventListener('click', e => { if (e.target === lb || e.target.id === 'lbClose') close(); });
+  document.addEventListener('keydown', e => {
+    if (!lb.classList.contains('open')) return;
+    if (e.key === 'Escape') close();
+    if (e.key === 'ArrowLeft') show(cur - 1);
+    if (e.key === 'ArrowRight') show(cur + 1);
+  });
 
   document.getElementById('quoteForm').addEventListener('submit', e => {
     e.preventDefault();
@@ -400,7 +616,7 @@
     const body = `Quote request - Hydro Performance Cleaning\nName: ${name}\nPhone: ${phone}\nAddress: ${f.address.value.trim() || '-'}\nServices: ${svcs}\nNotes: ${f.msg.value.trim() || '-'}`;
     const via = f.querySelector('input[name=via]:checked').value;
     window.location.href = via === 'email'
-      ? `mailto:ashley.hpcleans@gmail.com?subject=${encodeURIComponent('Quote request from ' + name)}&body=${encodeURIComponent(body)}`
+      ? `mailto:hpcleans@outlook.com?subject=${encodeURIComponent('Quote request from ' + name)}&body=${encodeURIComponent(body)}`
       : `sms:+12057289796?&body=${encodeURIComponent(body)}`;
   });
 </script>

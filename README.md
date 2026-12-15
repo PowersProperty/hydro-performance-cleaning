@@ -7,17 +7,18 @@ It's a plain static site: one `index.html` plus `images/`. There's no build step
 - **Photos:** the 9 before/after photos Ashley Phelps emailed on May 15, 2026 (subject "Hydro"). They are resized for the web.
 - **Business details:** Hunter's interview notes (`Pressure_Washing_Field_Observations_v1.docx`) and the AI Systems pipeline sheet.
 - **Logo and banner:** Hunter's own artwork (`images/logo-full.jpg`, `logo-mark.jpg`, `banner.jpg`, `favicon.png`).
-- **Contact:** 205-728-9796 (the number on the logo) and ashley.hpcleans@gmail.com.
+- **Contact:** 205-728-9796 and hpcleans@outlook.com (per Ashley, Dec 4, 2026). Facebook: https://www.facebook.com/share/1DcQUtAquC/
+- **Reviews, bio, service area and 32 before/after photos:** Ashley's email of Dec 4, 2026. Photos are in `images/work/` (`-sm` = gallery thumbnail).
 - **Domain:** hydroperformancecleaning.com, registered at Namecheap on Hunter's account (`hpcleansllc`) on May 18, 2026, for 2 years.
 
 ## Confirm with Hunter or Ashley before launch
 - [x] Business name: Hydro Performance Cleaning (confirmed from the original Manus site, hydroclean-br7fqq9h.manus.space)
 - [x] Real logo and services banner (added)
 - [x] Phone: 205-728-9796 (from the logo). The email is ashley.hpcleans@gmail.com.
-- [ ] Service area wording ("Birmingham, AL")
-- [ ] Service list. The photos show roof soft washing, but his notes say he limits roof work.
+- [x] Service area: Jefferson, Shelby, St. Clair, Blount and Walker counties
+- [x] Roof cleaning: advertise it (confirmed)
 - [x] Licensed & Insured (stated on his banner)
-- [ ] Facebook page link and any reviews to add
+- [x] Facebook link and 8 reviews added
 
 ## Quote form
 The form doesn't need a server. It opens the visitor's text or email app with their details filled in.
