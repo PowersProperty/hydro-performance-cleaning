@@ -92,7 +92,13 @@
   @media (max-width:600px){.svc-grid{grid-template-columns:1fr}}
   .svc{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,border-color .2s}
   .svc:hover{transform:translateY(-4px);border-color:rgba(108,196,243,.5)}
-  .svc img{aspect-ratio:16/10;object-fit:cover;width:100%}
+  .svc-media{position:relative;display:block;padding:0;border:0;background:#0e0d0d;cursor:zoom-in;width:100%}
+  .svc-media img{width:100%;height:auto;aspect-ratio:800/1204}
+  .ba{position:absolute;left:10px;font-family:Saira,sans-serif;font-style:italic;font-weight:800;text-transform:uppercase;font-size:.75rem;letter-spacing:.08em;padding:.3em .7em;border-radius:6px;color:#fff}
+  .ba.b{top:10px;background:rgba(216,57,43,.92)}
+  .ba.a{top:calc(50% + 10px);background:rgba(47,143,216,.95);color:#06121d}
+  .zoom{position:absolute;right:10px;top:10px;width:34px;height:34px;border-radius:8px;display:grid;place-items:center;background:rgba(14,13,13,.75);color:#fff;font-size:1.1rem}
+  .lb.single .nav-b{display:none}
   .svc-body{padding:20px 22px 24px}
   .svc h3{font-family:Saira,sans-serif;font-style:italic;font-weight:800;text-transform:uppercase;font-size:1.3rem;margin:0 0 .35em;color:var(--cream);letter-spacing:.02em}
   .svc p{margin:0;color:var(--muted)}
@@ -281,27 +287,27 @@
       </div>
       <div class="svc-grid">
         <article class="svc">
-          <img src="images/work/storefront-sidewalk-sm.jpg" alt="Commercial storefront sidewalk before and after power washing" loading="lazy">
+          <button type="button" class="svc-media" data-full="images/work/storefront-sidewalk.jpg" aria-label="View larger: Commercial storefront sidewalk before and after power washing"><img src="images/work/storefront-sidewalk-card.jpg" alt="Commercial storefront sidewalk before and after power washing" loading="lazy" width="800" height="1204"><span class="ba b">Before</span><span class="ba a">After</span><span class="zoom" aria-hidden="true">⤢</span></button>
           <div class="svc-body"><h3>Residential &amp; Commercial Power Washing</h3><p>Storefronts, sidewalks, buildings, churches and homes. Fully licensed and insured for commercial work.</p></div>
         </article>
         <article class="svc">
-          <img src="images/work/house-wash-siding-brick-sm.jpg" alt="House siding before and after house wash" loading="lazy">
+          <button type="button" class="svc-media" data-full="images/work/house-wash-siding-brick.jpg" aria-label="View larger: House siding before and after house wash"><img src="images/work/house-wash-siding-brick-card.jpg" alt="House siding before and after house wash" loading="lazy" width="800" height="1204"><span class="ba b">Before</span><span class="ba a">After</span><span class="zoom" aria-hidden="true">⤢</span></button>
           <div class="svc-body"><h3>House Wash</h3><p>Green mildew, algae and grime lifted off vinyl, brick and painted siding without damaging it.</p></div>
         </article>
         <article class="svc">
-          <img src="images/work/carport-roof-moss-sm.jpg" alt="Moss-covered roof before and after roof wash" loading="lazy">
+          <button type="button" class="svc-media" data-full="images/work/carport-roof-moss.jpg" aria-label="View larger: Moss-covered roof before and after roof wash"><img src="images/work/carport-roof-moss-card.jpg" alt="Moss-covered roof before and after roof wash" loading="lazy" width="800" height="1204"><span class="ba b">Before</span><span class="ba a">After</span><span class="zoom" aria-hidden="true">⤢</span></button>
           <div class="svc-body"><h3>Roof Wash</h3><p>Moss, lichen and black streaks treated on shingle and metal roofs, from homes to church buildings.</p></div>
         </article>
         <article class="svc">
-          <img src="images/work/driveway-garage-sm.jpg" alt="Driveway before and after surface cleaning" loading="lazy">
+          <button type="button" class="svc-media" data-full="images/work/driveway-garage.jpg" aria-label="View larger: Driveway before and after surface cleaning"><img src="images/work/driveway-garage-card.jpg" alt="Driveway before and after surface cleaning" loading="lazy" width="800" height="1204"><span class="ba b">Before</span><span class="ba a">After</span><span class="zoom" aria-hidden="true">⤢</span></button>
           <div class="svc-body"><h3>Surface Cleaning</h3><p>Driveways, patios, pool decks and walkways. Concrete, flagstone and brick brought back to their true color.</p></div>
         </article>
         <article class="svc">
-          <img src="images/work/archers-brook-sign-sm.jpg" alt="Stone neighborhood entrance before and after soft wash" loading="lazy">
+          <button type="button" class="svc-media" data-full="images/work/archers-brook-sign.jpg" aria-label="View larger: Stone neighborhood entrance before and after soft wash"><img src="images/work/archers-brook-sign-card.jpg" alt="Stone neighborhood entrance before and after soft wash" loading="lazy" width="800" height="1204"><span class="ba b">Before</span><span class="ba a">After</span><span class="zoom" aria-hidden="true">⤢</span></button>
           <div class="svc-body"><h3>Soft Wash</h3><p>Low-pressure cleaning for stone, stucco, signs and delicate surfaces. Safe on anything that can't take a blast.</p></div>
         </article>
         <article class="svc">
-          <img src="images/work/wood-fence-2-sm.jpg" alt="Wood fence before and after cleaning" loading="lazy">
+          <button type="button" class="svc-media" data-full="images/work/wood-fence-2.jpg" aria-label="View larger: Wood fence before and after cleaning"><img src="images/work/wood-fence-2-card.jpg" alt="Wood fence before and after cleaning" loading="lazy" width="800" height="1204"><span class="ba b">Before</span><span class="ba a">After</span><span class="zoom" aria-hidden="true">⤢</span></button>
           <div class="svc-body"><h3>Fence &amp; Deck Cleaning</h3><p>Wood and vinyl fences, decks and outbuildings brightened back up and ready for summer.</p></div>
         </article>
         <div class="svc-minis">
@@ -595,13 +601,19 @@
     lbCap.textContent = v[cur].querySelector('figcaption').textContent;
     lb.classList.add('open');
   }
-  shots.forEach(s => s.addEventListener('click', () => show(visible().indexOf(s))));
+  shots.forEach(s => s.addEventListener('click', () => { lb.classList.remove('single'); show(visible().indexOf(s)); }));
+  document.querySelectorAll('.svc-media').forEach(b => b.addEventListener('click', () => {
+    lbImg.src = b.dataset.full; lbImg.alt = b.querySelector('img').alt;
+    lbCap.textContent = b.closest('.svc').querySelector('h3').textContent;
+    lb.classList.add('open', 'single');
+  }));
   const close = () => lb.classList.remove('open');
   document.getElementById('lbPrev').addEventListener('click', e => { e.stopPropagation(); show(cur - 1); });
   document.getElementById('lbNext').addEventListener('click', e => { e.stopPropagation(); show(cur + 1); });
   lb.addEventListener('click', e => { if (e.target === lb || e.target.id === 'lbClose') close(); });
   document.addEventListener('keydown', e => {
     if (!lb.classList.contains('open')) return;
+    if (lb.classList.contains('single') && e.key !== 'Escape') return;
     if (e.key === 'Escape') close();
     if (e.key === 'ArrowLeft') show(cur - 1);
     if (e.key === 'ArrowRight') show(cur + 1);
